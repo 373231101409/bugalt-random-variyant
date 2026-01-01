@@ -1,0 +1,8 @@
+
+body{font-family:Arial;background:#f4f4f4}
+#app{max-width:600px;margin:40px auto}
+.card{background:#fff;padding:20px;border-radius:10px}
+button{width:100%;padding:10px;margin:5px 0}
+.green{background:#c8f7c5}
+.red{background:#f7c5c5}
+.controls{margin-top:10px}
